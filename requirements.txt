@@ -1,0 +1,6 @@
+yfinance
+pandas
+streamlit
+gymnasium
+stable-baselines3
+plotly
